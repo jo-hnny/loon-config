@@ -1,33 +1,64 @@
-# AI 服务专属规则（绑定至策略组 AI，建议在 Loon 中指定美/日/新等干净节点，避开香港）
+# AI 服务专属规则（绑定至策略组 AI，请务必在 Loon 中选美/日/新等非香港节点，勿选 Auto）
 
-# OpenAI / ChatGPT / Sora
+# --- OpenAI / ChatGPT / Sora（含登录认证、风控验证、功能开关与语音流，防混走香港 IP 导致不可用）---
 DOMAIN-SUFFIX, openai.com
 DOMAIN-SUFFIX, chatgpt.com
 DOMAIN-SUFFIX, oaistatic.com
 DOMAIN-SUFFIX, oaiusercontent.com
 DOMAIN-SUFFIX, sora.com
 DOMAIN-SUFFIX, ai.com
+DOMAIN-KEYWORD, openai
 DOMAIN, chat.openai.com.cdn.cloudflare.net
+DOMAIN, openai-api.arkoselabs.com
+DOMAIN, browser-intake-datadoghq.com
+DOMAIN, openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+DOMAIN, openaicomproductionae4b.blob.core.windows.net
+DOMAIN, production-openaicom-storage.azureedge.net
+DOMAIN, challenges.cloudflare.com
+DOMAIN-SUFFIX, auth0.com
+DOMAIN-SUFFIX, client-api.arkoselabs.com
+DOMAIN-SUFFIX, arkoselabs.com
+DOMAIN-SUFFIX, events.statsigapi.net
+DOMAIN-SUFFIX, statsigapi.net
+DOMAIN-SUFFIX, api.statsig.com
+DOMAIN-SUFFIX, featuregates.org
+DOMAIN-SUFFIX, chatgpt.livekit.cloud
+DOMAIN-SUFFIX, host.livekit.cloud
+DOMAIN-SUFFIX, turn.livekit.cloud
+DOMAIN-SUFFIX, openaiapi-site.azureedge.net
+DOMAIN-SUFFIX, openaicom.imgix.net
+DOMAIN-SUFFIX, identrust.com
+DOMAIN-SUFFIX, intercom.io
+DOMAIN-SUFFIX, intercomcdn.com
+DOMAIN-SUFFIX, launchdarkly.com
+DOMAIN-SUFFIX, observeit.net
+DOMAIN-SUFFIX, sentry.io
+IP-ASN, 20473, no-resolve
+IP-CIDR, 24.199.123.28/32, no-resolve
+IP-CIDR, 64.23.132.171/32, no-resolve
 
-# Anthropic / Claude
+# --- Anthropic / Claude ---
 DOMAIN-SUFFIX, anthropic.com
 DOMAIN-SUFFIX, claude.ai
 DOMAIN-SUFFIX, claude.com
 DOMAIN-SUFFIX, claudeusercontent.com
+DOMAIN, servd-anthropic-website.b-cdn.net
 
-# Google Gemini / AI Studio / DeepMind / NotebookLM
+# --- Google Gemini / AI Studio / DeepMind / NotebookLM ---
 DOMAIN, gemini.google.com
 DOMAIN, aistudio.google.com
 DOMAIN, makersuite.google.com
 DOMAIN, generativelanguage.googleapis.com
 DOMAIN, alkalimakersuite-pa.clients6.google.com
+DOMAIN, proactivebackend-pa.googleapis.com
+DOMAIN, robinfrontend-pa.googleapis.com
 DOMAIN, notebooklm.google.com
 DOMAIN, notebooklm.google
 DOMAIN-SUFFIX, deepmind.com
 DOMAIN-SUFFIX, deepmind.google
 DOMAIN-SUFFIX, labs.google
 
-# AI 编程与搜索工具
+# --- AI 编程与搜索工具 ---
 DOMAIN-SUFFIX, cursor.sh
 DOMAIN-SUFFIX, cursor.com
 DOMAIN-SUFFIX, githubcopilot.com
