@@ -1,0 +1,43 @@
+# AI 服务专属规则（绑定至策略组 AI，建议在 Loon 中指定美/日/新等干净节点，避开香港）
+
+# OpenAI / ChatGPT / Sora
+DOMAIN-SUFFIX, openai.com
+DOMAIN-SUFFIX, chatgpt.com
+DOMAIN-SUFFIX, oaistatic.com
+DOMAIN-SUFFIX, oaiusercontent.com
+DOMAIN-SUFFIX, sora.com
+DOMAIN-SUFFIX, ai.com
+DOMAIN, chat.openai.com.cdn.cloudflare.net
+
+# Anthropic / Claude
+DOMAIN-SUFFIX, anthropic.com
+DOMAIN-SUFFIX, claude.ai
+DOMAIN-SUFFIX, claude.com
+DOMAIN-SUFFIX, claudeusercontent.com
+
+# Google Gemini / AI Studio / DeepMind / NotebookLM
+DOMAIN, gemini.google.com
+DOMAIN, aistudio.google.com
+DOMAIN, makersuite.google.com
+DOMAIN, generativelanguage.googleapis.com
+DOMAIN, alkalimakersuite-pa.clients6.google.com
+DOMAIN, notebooklm.google.com
+DOMAIN, notebooklm.google
+DOMAIN-SUFFIX, deepmind.com
+DOMAIN-SUFFIX, deepmind.google
+DOMAIN-SUFFIX, labs.google
+
+# AI 编程与搜索工具
+DOMAIN-SUFFIX, cursor.sh
+DOMAIN-SUFFIX, cursor.com
+DOMAIN-SUFFIX, githubcopilot.com
+DOMAIN, copilot.microsoft.com
+DOMAIN-SUFFIX, perplexity.ai
+DOMAIN-SUFFIX, x.ai
+DOMAIN-SUFFIX, grok.com
+DOMAIN-SUFFIX, poe.com
+DOMAIN-SUFFIX, openrouter.ai
+DOMAIN-SUFFIX, groq.com
+DOMAIN-SUFFIX, huggingface.co
+DOMAIN-SUFFIX, hf.co
+DOMAIN-SUFFIX, midjourney.com

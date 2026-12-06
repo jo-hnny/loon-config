@@ -1,4 +1,4 @@
-# 个人屏蔽 / 去广告规则（命中后走 REJECT）
-# 示例：
+# 个人补充屏蔽规则（在 AdvertisingLite 之上按需补充，最高优先级）
+# 语法示例：
 # DOMAIN, ads.example.com
 # DOMAIN-SUFFIX, tracker.example.com

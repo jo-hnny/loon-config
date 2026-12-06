@@ -1,11 +1,19 @@
-# 个人直连规则（命中后直接走本地宽带 / Wi-Fi，不经过代理节点）
-# 语法参考：DOMAIN / DOMAIN-SUFFIX / DOMAIN-KEYWORD / IP-CIDR
+# 个人直连规则（最高优先级，强制直连）
+# 注：常见国内站点已由 China.list + GEOIP,CN 自动直连，这里只维护个人高频与易被误代理的补充项
 
 # 本地与家庭局域网
 DOMAIN-SUFFIX, local
 DOMAIN-SUFFIX, lan
 
-# 常见国内测速与公共 DNS 服务
+# 远程桌面（防止远程控制 Mac mini 时绕代理卡顿）
+DOMAIN-SUFFIX, uu.163.com
+DOMAIN-SUFFIX, uuremote.com
+DOMAIN-SUFFIX, todesk.com
+DOMAIN-SUFFIX, oray.com
+DOMAIN-SUFFIX, oray.net
+DOMAIN-SUFFIX, sunlogin.net
+
+# 公共 DNS 与国内测速
 DOMAIN-SUFFIX, alidns.com
 DOMAIN-SUFFIX, dnspod.cn
 DOMAIN-SUFFIX, speedtest.cn
