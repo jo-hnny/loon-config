@@ -1,0 +1,14 @@
+# 个人代理规则（命中后走 Proxy 策略组）
+# 确保 GitHub Raw 走代理，这样 Mac 与 iPhone 更新本仓库规则时不会超时
+
+DOMAIN-SUFFIX, github.com
+DOMAIN-SUFFIX, githubusercontent.com
+DOMAIN-SUFFIX, githubassets.com
+DOMAIN-SUFFIX, github.io
+
+# 按需在下面补充你常用的海外开发 / AI 域名，例如：
+# DOMAIN-SUFFIX, openai.com
+# DOMAIN-SUFFIX, anthropic.com
+# DOMAIN-SUFFIX, claude.ai
+# DOMAIN-SUFFIX, google.com
+# DOMAIN-SUFFIX, googleapis.com

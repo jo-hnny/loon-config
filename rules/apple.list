@@ -1,0 +1,16 @@
+# Apple CDN、系统更新、iCloud 静态资源与 networkQuality 测速
+# 绑定至策略组 Apple（默认 DIRECT 直连，避免被代理到海外导致下载限速和满载高延迟）
+
+DOMAIN-SUFFIX, aaplimg.com
+DOMAIN-SUFFIX, cdn-apple.com
+DOMAIN-SUFFIX, mzstatic.com
+DOMAIN-SUFFIX, icloud-content.com
+DOMAIN-SUFFIX, apple-cloudkit.com
+DOMAIN-SUFFIX, apple-livephotoskit.com
+DOMAIN-SUFFIX, appldnld.apple.com
+DOMAIN-SUFFIX, swcdn.apple.com
+DOMAIN-SUFFIX, swdist.apple.com
+DOMAIN-SUFFIX, updates-http.cdn-apple.com
+DOMAIN-SUFFIX, iosapps.itunes.apple.com
+DOMAIN-SUFFIX, osxapps.itunes.apple.com
+DOMAIN-SUFFIX, mensura.cdn-apple.com

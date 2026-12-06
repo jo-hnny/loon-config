@@ -1,0 +1,11 @@
+# 个人直连规则（命中后直接走本地宽带 / Wi-Fi，不经过代理节点）
+# 语法参考：DOMAIN / DOMAIN-SUFFIX / DOMAIN-KEYWORD / IP-CIDR
+
+# 本地与家庭局域网
+DOMAIN-SUFFIX, local
+DOMAIN-SUFFIX, lan
+
+# 常见国内测速与公共 DNS 服务
+DOMAIN-SUFFIX, alidns.com
+DOMAIN-SUFFIX, dnspod.cn
+DOMAIN-SUFFIX, speedtest.cn
