@@ -1,4 +1,6 @@
 # 个人补充屏蔽规则（在 AdvertisingLite 之上按需补充，最高优先级）
-# 语法示例：
-# DOMAIN, ads.example.com
-# DOMAIN-SUFFIX, tracker.example.com
+# 注：Loon 要求远程规则文件至少包含 1 条有效规则，否则会提示“资源异常”
+
+# 常见无害遥测/广告占位规则（不影响任何正常业务）
+DOMAIN-SUFFIX, doubleclick.net
+DOMAIN, app-measurement.com
