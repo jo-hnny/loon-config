@@ -5,8 +5,14 @@
 # 无需在此手动穷举！
 # 这里仅保留极少数“必须确保走代理、避免更新失败或被国内 CDN 误判直连”的例外域名。
 
-# GitHub（确保本仓库规则更新永不超时）
+# GitHub（确保本仓库规则更新、Release 下载与容器镜像永不超时）
 DOMAIN-SUFFIX, github.com
 DOMAIN-SUFFIX, githubusercontent.com
 DOMAIN-SUFFIX, githubassets.com
 DOMAIN-SUFFIX, github.io
+DOMAIN-SUFFIX, github.dev
+DOMAIN-SUFFIX, github.blog
+DOMAIN-SUFFIX, githubapp.com
+DOMAIN-SUFFIX, githubstatus.com
+DOMAIN-SUFFIX, ghcr.io
+DOMAIN-SUFFIX, git.io
