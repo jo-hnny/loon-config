@@ -17,3 +17,18 @@ DOMAIN-SUFFIX, sunlogin.net
 DOMAIN-SUFFIX, alidns.com
 DOMAIN-SUFFIX, dnspod.cn
 DOMAIN-SUFFIX, speedtest.cn
+
+# Steam 游戏下载 CDN 与联机中继（直连跑满宽带省流量；社区/商店/创意工坊仍自动走代理）
+DOMAIN-SUFFIX, steamcontent.com
+DOMAIN-SUFFIX, steamserver.net
+DOMAIN-SUFFIX, cm.steampowered.com
+DOMAIN-SUFFIX, steamchina.com
+DOMAIN, dl.steam.clngaa.com
+DOMAIN, dl.steam.ksyna.com
+DOMAIN, st.dl.bscstorage.net
+DOMAIN, st.dl.eccdnx.com
+DOMAIN, st.dl.pinyuncloud.com
+DOMAIN, steampipe.steamcontent.tnkjmec.com
+DOMAIN, steampowered.com.8686c.com
+DOMAIN, steamstatic.com.8686c.com
+DOMAIN, xz.pphimalayanrt.com
